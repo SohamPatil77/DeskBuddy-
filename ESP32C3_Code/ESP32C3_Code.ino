@@ -36,7 +36,7 @@ void drawAngryEye(Eye& e, bool isLeft);         // Function prototype for drawin
 // Contains user-configurable variables like WiFi credentials and API keys.
 const char* WIFI_SSID = "Samsung s24+";         // Your WiFi network name (SSID)
 const char* WIFI_PASSWORD = "soham@0084";       // Your WiFi network password
-const char* API_KEY = "abfd9a2c9af299925cffa33ca3d2cd46"; // OpenWeatherMap API key for weather data
+const char* API_KEY = "your key"; // OpenWeatherMap API key for weather data
 const char* CITY = "Pune";                      // City for weather data retrieval
 const char* COUNTRY = "IN";                     // Country code for weather data retrieval
 const char* TZ_INFO = "IST-5:30";               // Timezone information (Indian Standard Time, UTC+5:30)
